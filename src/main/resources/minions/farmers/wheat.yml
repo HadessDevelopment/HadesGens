@@ -1,0 +1,14 @@
+id: "wheat_farmer"
+minion:
+  display-name: "&eWheat Farmer"
+  action-delay: 15
+  # For farmers, this is the seed they plant.
+  block-to-place: "WHEAT"
+  tool: "DIAMOND_HOE"
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    leather-color: "245,222,179" # Wheat Color
+  inventory-size: 9

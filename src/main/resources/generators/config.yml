@@ -1,0 +1,27 @@
+# ------------------------------------------ #
+# HadesGens Generator Configuration         #
+# ------------------------------------------ #
+
+# Define all your generators here.
+# You can add as many as you like.
+gens:
+  coal_gen:
+    name: "Coal Generator"
+    material: "COAL_ORE"
+    productionRate: 1.0
+    cost: 100.0
+  iron_gen:
+    name: "Iron Generator"
+    material: "IRON_ORE"
+    productionRate: 0.5
+    cost: 500.0
+  gold_gen:
+    name: "Gold Generator"
+    material: "GOLD_ORE"
+    productionRate: 0.25
+    cost: 2000.0
+  diamond_gen:
+    name: "Diamond Generator"
+    material: "DIAMOND_ORE"
+    productionRate: 0.1
+    cost: 10000.0

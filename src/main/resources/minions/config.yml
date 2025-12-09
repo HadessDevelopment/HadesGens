@@ -1,0 +1,11 @@
+# ------------------------------------------ #
+# HadesGens Main Minion Configuration       #
+# ------------------------------------------ #
+
+# Set this to false to completely disable the minion system.
+# This will stop all minion tasks and prevent minions from being placed or loaded.
+minions-enabled: true
+
+# Set this to true to enable verbose debug messages in chat for minion actions.
+# Useful for troubleshooting.
+debug-mode: false

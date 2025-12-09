@@ -1,0 +1,36 @@
+# ------------------------------------------ #
+# HadesGens Mobcoin Configuration           #
+# ------------------------------------------ #
+
+# Base mobcoin drop amount for each mob type.
+# This is the amount dropped for a single mob kill (stack size 1) before any armor bonuses.
+mob-values:
+  ZOMBIE: 1.0
+  SKELETON: 1.2
+  CREEPER: 1.5
+  BLAZE: 2.0
+  DEFAULT: 1.0 # Fallback for any mob not listed
+
+# The chance for an upgrade fragment to drop from a spawner mob.
+# 1 in X chance. For example, 300 means a 1 in 300 chance.
+upgrade-fragment-drop-chance: 300
+
+# Configuration for Spawner Booster Island Upgrade
+spawner-booster:
+  # The percentage reduction in spawner delay per upgrade level.
+  # For example, 0.05 means a 5% reduction per level.
+  reduction-per-level: 0.05
+
+# Configuration for Mob Drop Multiplier Island Upgrade
+mob-drop-multiplier:
+  # The percentage increase in mob drops per upgrade level.
+  # For example, 0.05 means a 5% increase per level.
+  bonus-per-level: 0.05
+
+# Configuration for Empowered Mob Variants
+mob-variants:
+  empowered:
+    name-prefix: "&c&lEmpowered "
+    health-multiplier: 2.0
+    damage-multiplier: 1.5
+    mobcoin-multiplier: 2.5

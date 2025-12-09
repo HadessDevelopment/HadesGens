@@ -1,0 +1,12 @@
+item:
+  material: "LEATHER_LEGGINGS"
+  color: "255,0,0"
+  name: "&cCoin Hunter Leggings &7(Tier 1)"
+  lore:
+    - "&7A special pair of leggings that increases"
+    - "&7your Mobcoin drops by &b7%&7."
+    - ""
+    - "&eCost: &6130 Mobcoins"
+cost: 130
+command: "givetiereditem %player% coinhunter_leggings 1"
+slot: 12

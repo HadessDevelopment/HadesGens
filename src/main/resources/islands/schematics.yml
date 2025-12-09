@@ -1,0 +1,16 @@
+# ------------------------------------------ #
+# HadesGens Island Schematics Configuration #
+# ------------------------------------------ #
+
+# Define the schematics available for island generation.
+# Schematics should be placed in the plugins/HadesGens/islands/schematics directory.
+
+schematics:
+  default_island:
+    filename: "default_island.schem"
+    # Offset from the island's home location (0, 70, 0) to the schematic's paste origin.
+    # This is crucial for correct placement relative to the player's spawn point.
+    offset_x: 0
+    offset_y: -1 # Paste schematic 1 block below the home Y (70)
+    offset_z: 0
+  # Add more schematics here

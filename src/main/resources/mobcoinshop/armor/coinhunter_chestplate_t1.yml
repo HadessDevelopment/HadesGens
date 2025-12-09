@@ -1,0 +1,12 @@
+item:
+  material: "LEATHER_CHESTPLATE"
+  color: "255,0,0"
+  name: "&cCoin Hunter Chestplate &7(Tier 1)"
+  lore:
+    - "&7A special chestplate that increases"
+    - "&7your Mobcoin drops by &b8%&7."
+    - ""
+    - "&eCost: &6150 Mobcoins"
+cost: 150
+command: "givetiereditem %player% coinhunter_chestplate 1"
+slot: 11

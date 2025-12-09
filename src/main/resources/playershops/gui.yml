@@ -1,0 +1,35 @@
+# ------------------------------------------ #
+# Player Shop GUI Configuration             #
+# ------------------------------------------ #
+
+gui-titles:
+  player-shop-management-gui: "&8Manage Your Shop"
+
+player-shop-management-gui-items:
+  change-item-button:
+    material: CHEST
+    display-name: "&bChange Item for Sale"
+    lore:
+      - "&7Hold the new item in your hand"
+      - "&7and click here to change it."
+  change-price-button:
+    material: GOLD_INGOT
+    display-name: "&bChange Price"
+    lore:
+      - "&7Click to set a new price."
+  change-quantity-button:
+    material: IRON_INGOT
+    display-name: "&bChange Quantity"
+    lore:
+      - "&7Click to set a new quantity."
+  withdraw-earnings-button:
+    material: DIAMOND
+    display-name: "&aWithdraw Earnings"
+    lore:
+      - "&7Current Earnings: &6$%earnings%"
+      - "&7Click to withdraw all earnings."
+  remove-shop-button:
+    material: BARRIER
+    display-name: "&cRemove Shop"
+    lore:
+      - "&7Click to permanently remove this shop."

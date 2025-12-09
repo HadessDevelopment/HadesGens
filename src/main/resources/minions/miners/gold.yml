@@ -1,0 +1,13 @@
+id: "gold_miner"
+minion:
+  display-name: "&eGold Miner"
+  action-delay: 15
+  block-to-place: "GOLD_ORE"
+  tool: "DIAMOND_PICKAXE"
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    leather-color: "255,255,85" # Yellow
+  inventory-size: 9

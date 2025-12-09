@@ -1,0 +1,12 @@
+item:
+  material: "WOODEN_SWORD"
+  name: "&cCoin Hunter Sword &7(Tier 1)"
+  lore:
+    - "&7A special sword that deals &b+10% damage"
+    - "&7to mobs from spawners."
+    - "&7(Unbreakable)"
+    - ""
+    - "&eCost: &6250 Mobcoins"
+cost: 250
+command: "givetiereditem %player% coinhunter_sword 1"
+slot: 15

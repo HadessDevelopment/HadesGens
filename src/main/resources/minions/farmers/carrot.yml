@@ -1,0 +1,13 @@
+id: "carrot_farmer"
+minion:
+  display-name: "&6Carrot Farmer"
+  action-delay: 12
+  block-to-place: "CARROTS"
+  tool: "DIAMOND_HOE"
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    leather-color: "255,140,0" # Orange
+  inventory-size: 9

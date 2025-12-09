@@ -1,0 +1,191 @@
+# ------------------------------------------ #
+# HadesGens Mobcoin Shop Configuration      #
+# ------------------------------------------ #
+
+# Define all your shop pages here.
+# The 'main' page is the one that opens with /mobshop.
+pages:
+  main:
+    title: "&8Mobcoin Shop"
+    size: 27
+    items:
+      armor_weapons:
+        slot: 11
+        item:
+          material: "DIAMOND_SWORD"
+          name: "&cArmor & Weapons"
+          lore:
+            - "&7Click to view armor and weapons."
+        action: "open_page:armor_weapons"
+      upgrades:
+        slot: 13
+        item:
+          material: "ANVIL"
+          name: "&bUpgrades"
+          lore:
+            - "&7Click to upgrade your gear."
+        action: "open_page:upgrades"
+      spawners:
+        slot: 15
+        item:
+          material: "SPAWNER"
+          name: "&eSpawners"
+          lore:
+            - "&7Click to buy spawners."
+        action: "open_page:spawners"
+
+  armor_weapons:
+    title: "&8Armor & Weapons"
+    size: 54
+    items:
+      coinhunter_helmet:
+        slot: 10
+        item:
+          material: "LEATHER_HELMET"
+          color: "255,0,0"
+          name: "&cCoin Hunter Helmet &7(Tier I)"
+          lore:
+            - "&7Increases Mobcoin drops by &b5%&7."
+            - ""
+            - "&eCost: &6100 Mobcoins"
+        cost: 100
+        action: "buy:givetiereditem %player% coinhunter_helmet 1"
+      coinhunter_chestplate:
+        slot: 11
+        item:
+          material: "LEATHER_CHESTPLATE"
+          color: "255,0,0"
+          name: "&cCoin Hunter Chestplate &7(Tier I)"
+          lore:
+            - "&7Increases Mobcoin drops by &b8%&7."
+            - ""
+            - "&eCost: &6150 Mobcoins"
+        cost: 150
+        action: "buy:givetiereditem %player% coinhunter_chestplate 1"
+      coinhunter_leggings:
+        slot: 12
+        item:
+          material: "LEATHER_LEGGINGS"
+          color: "255,0,0"
+          name: "&cCoin Hunter Leggings &7(Tier I)"
+          lore:
+            - "&7Increases Mobcoin drops by &b7%&7."
+            - ""
+            - "&eCost: &6130 Mobcoins"
+        cost: 130
+        action: "buy:givetiereditem %player% coinhunter_leggings 1"
+      coinhunter_boots:
+        slot: 13
+        item:
+          material: "LEATHER_BOOTS"
+          color: "255,0,0"
+          name: "&cCoin Hunter Boots &7(Tier I)"
+          lore:
+            - "&7Increases Mobcoin drops by &b4%&7."
+            - ""
+            - "&eCost: &680 Mobcoins"
+        cost: 80
+        action: "buy:givetiereditem %player% coinhunter_boots 1"
+      coinhunter_sword:
+        slot: 15
+        item:
+          material: "WOODEN_SWORD"
+          name: "&cCoin Hunter Sword &7(Tier I)"
+          lore:
+            - "&7Deals &b+50% damage&7 to spawner mobs."
+            - "&7(Unbreakable)"
+            - ""
+            - "&eCost: &6250 Mobcoins"
+        cost: 250
+        action: "buy:givetiereditem %player% coinhunter_sword 1"
+      back_button:
+        slot: 49
+        item:
+          material: "ARROW"
+          name: "&aBack to Main Menu"
+        action: "open_page:main"
+
+  upgrades:
+    title: "&8Upgrades"
+    size: 27
+    items:
+      upgrade_gear:
+        slot: 11
+        item:
+          material: "ANVIL"
+          name: "&bUpgrade Gear"
+          lore:
+            - "&7Click to upgrade your Coin Hunter gear."
+        action: "open_upgrade_menu"
+      enchantment_menu:
+        slot: 15
+        item:
+          material: "ENCHANTING_TABLE"
+          name: "&bEnchantment Menu"
+          lore:
+            - "&7Click to enchant your Coin Hunter Sword!"
+        action: "open_enchant_menu"
+      back_button:
+        slot: 22
+        item:
+          material: "ARROW"
+          name: "&aBack to Main Menu"
+        action: "open_page:main"
+
+  spawners:
+    title: "&8Spawners"
+    size: 54
+    items:
+      zombie_spawner:
+        slot: 10
+        item:
+          material: "SPAWNER"
+          name: "&eZombie Spawner"
+          lore:
+            - "&eCost: &61000 Mobcoins"
+        cost: 1000
+        action: "buy:hadespawner ZOMBIE %player%"
+      skeleton_spawner:
+        slot: 11
+        item:
+          material: "SPAWNER"
+          name: "&eSkeleton Spawner"
+          lore:
+            - "&eCost: &61500 Mobcoins"
+        cost: 1500
+        action: "buy:hadespawner SKELETON %player%"
+      creeper_spawner:
+        slot: 12
+        item:
+          material: "SPAWNER"
+          name: "&eCreeper Spawner"
+          lore:
+            - "&eCost: &62500 Mobcoins"
+        cost: 2500
+        action: "buy:hadespawner CREEPER %player%"
+      blaze_spawner:
+        slot: 13
+        item:
+          material: "SPAWNER"
+          name: "&eBlaze Spawner"
+          lore:
+            - "&eCost: &65000 Mobcoins"
+        cost: 5000
+        action: "buy:hadespawner BLAZE %player%"
+      back_button:
+        slot: 49
+        item:
+          material: "ARROW"
+          name: "&aBack to Main Menu"
+        action: "open_page:main"
+
+# Enchantment costs for the enchantment menu
+enchantments:
+  sharpness:
+    cost: 500.0
+  sweeping_edge:
+    cost: 300.0
+  looting:
+    cost: 750.0
+  fire_aspect:
+    cost: 400.0

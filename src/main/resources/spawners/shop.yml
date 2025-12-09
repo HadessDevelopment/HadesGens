@@ -1,0 +1,86 @@
+# ------------------------------------------ #
+# HadesGens Spawner Shop Configuration      #
+# ------------------------------------------ #
+
+# Define all spawners for sale in the mobcoin shop here.
+# The key (e.g., 'zombie_spawner') is just an identifier.
+# The 'type' must be a valid EntityType.
+# The 'cost' is in mobcoins.
+# The 'slot' is the GUI slot where the item will appear.
+
+spawners:
+  # Passive Mobs
+  pig_spawner:
+    type: "PIG"
+    cost: 500
+    slot: 10
+  cow_spawner:
+    type: "COW"
+    cost: 750
+    slot: 11
+  sheep_spawner:
+    type: "SHEEP"
+    cost: 750
+    slot: 12
+  chicken_spawner:
+    type: "CHICKEN"
+    cost: 600
+    slot: 13
+  rabbit_spawner:
+    type: "RABBIT"
+    cost: 800
+    slot: 14
+  mooshroom_spawner:
+    type: "MOOSHROOM"
+    cost: 1200
+    slot: 15
+
+  # Hostile Mobs
+  zombie_spawner:
+    type: "ZOMBIE"
+    cost: 1000
+    slot: 19
+  skeleton_spawner:
+    type: "SKELETON"
+    cost: 1500
+    slot: 20
+  spider_spawner:
+    type: "SPIDER"
+    cost: 1300
+    slot: 21
+  creeper_spawner:
+    type: "CREEPER"
+    cost: 2500
+    slot: 22
+  witch_spawner:
+    type: "WITCH"
+    cost: 4000
+    slot: 24
+
+  # Nether Mobs
+  zombified_piglin_spawner:
+    type: "ZOMBIFIED_PIGLIN"
+    cost: 2000
+    slot: 28
+  blaze_spawner:
+    type: "BLAZE"
+    cost: 5000
+    slot: 29
+  magma_cube_spawner:
+    type: "MAGMA_CUBE"
+    cost: 2200
+    slot: 30
+  wither_skeleton_spawner:
+    type: "WITHER_SKELETON"
+    cost: 8000
+    slot: 32
+
+  # Other Mobs
+  iron_golem_spawner:
+    type: "IRON_GOLEM"
+    cost: 10000
+    slot: 37
+  villager_spawner:
+    type: "VILLAGER"
+    cost: 12000
+    slot: 38

@@ -1,0 +1,403 @@
+# ------------------------------------------ #
+# HadesGens Main Configuration              #
+# ------------------------------------------ #
+
+# General plugin settings
+settings:
+  island-protection-radius: 500 # Radius around island home where protection applies
+  island-level-calculation-radius: 250 # Radius for calculating island level
+  debug-mode: false # Set to true to enable extensive debug logging in console
+
+# Island Generation Settings
+island-settings:
+  island-spacing: 1000 # Distance between island homes
+  island-radius: 250 # Radius of an island for protection and level calculation
+  island-world-name: "skyblock_islands"
+  default-schematic: "default_island"
+
+# Minion Settings
+minions:
+  inventory-size: 9 # Default inventory size for minions (must be a multiple of 9)
+  gui-rows: 5 # Number of rows for the minion GUI (must be between 1 and 6)
+  minion-inventory-slots: [10, 11, 12, 19, 20, 21, 28, 29, 30] # Slots where minion's items are displayed
+
+# GUI Titles
+gui-titles:
+  generator-shop: "&8Generator Shop"
+  island-gui: "&8Your Island"
+  island-members-gui: "&8Island Members"
+  island-settings-gui: "&8Island Settings"
+  minion-inventory-gui: "%minion_display_name% Inventory" # Use %minion_display_name% as a placeholder
+  mobcoin-enchant-gui: "&8Enchantment Shop"
+  mobcoin-upgrade-gui: "&8Upgrade Gear"
+  player-shop-management-gui: "&8Manage Your Shop"
+  spawner-gui: "&8Spawner: %spawner_type%"
+  spawner-shop-gui: "&8Spawner Shop"
+  spawner-upgrade-gui: "&8Spawner Upgrades"
+
+# Scoreboard Settings
+scoreboard:
+  title: "&e&lHADES GENS"
+  update-interval-ticks: 20 # How often the scoreboard updates (20 ticks = 1 second)
+  lines:
+    - "&7 "
+    - "&fBalance:"
+    - "&a$%balance%"
+    - "&8  "
+    - "&fMobcoins:"
+    - "&6%mobcoins%"
+    - "&b   "
+    - "&fGenerators:"
+    - "%generators%" # Placeholder for dynamic generator lines
+    - "&d    "
+    - "&fOnline: &a%online_players%"
+
+# Island GUI Items
+island-gui-items:
+  create-island:
+    material: GRASS_BLOCK
+    display-name: "&aCreate Your Island"
+    lore:
+      - "&7Click to generate your new island!"
+  teleport-home:
+    material: ENDER_PEARL
+    display-name: "&aTeleport Home"
+    lore:
+      - "&7Click to teleport to your island."
+  island-members:
+    material: PLAYER_HEAD
+    display-name: "&bIsland Members"
+    lore:
+      - "&7Click to manage your island members."
+  island-settings:
+    material: REDSTONE
+    display-name: "&eIsland Settings"
+    lore:
+      - "&7Click to manage your island settings."
+
+# Island Members GUI Items
+island-members-gui-items:
+  owner-display:
+    display-name: "&6Island Owner: %player_name%"
+  member-display:
+    display-name: "&bMember: %player_name%"
+    lore:
+      - "&7Click to remove this member."
+  invite-button:
+    material: PLAYER_HEAD
+    display-name: "&aInvite New Member"
+    lore:
+      - "&7Click to invite a player to your island."
+  back-button:
+    material: ARROW
+    display-name: "&bBack to Island Menu"
+
+# Island Settings GUI Items
+island-settings-gui-items:
+  permission-item:
+    lore:
+      - "&7%description%"
+      - ""
+      - "&eStatus: %status%"
+      - "&8Click to toggle."
+  back-button:
+    material: ARROW
+    display-name: "&bBack to Island Menu"
+
+# Minion GUI Items
+minion-gui-items:
+  filler-item:
+    material: BLACK_STAINED_GLASS_PANE
+    display-name: " "
+
+# Mobcoin Enchant GUI Items
+mobcoin-enchant-gui-items:
+  filler-item:
+    material: BLACK_STAINED_GLASS_PANE
+    display-name: " "
+  enchant-item:
+    material: ENCHANTED_BOOK
+    lore:
+      - "&7Cost: &6%cost% Mobcoins"
+      - ""
+      - "&eClick to apply to your Coin Hunter Sword!"
+
+# Mobcoin Upgrade GUI Items
+mobcoin-upgrade-gui-items:
+  upgrade-button:
+    material: ANVIL
+    display-name: "&aUpgrade to Tier %tier%"
+    lore:
+      - "&7Cost: &6%cost% Mobcoins"
+      - ""
+      - "&eClick to upgrade!"
+  back-button:
+    material: ARROW
+    display-name: "&bBack to Shop"
+
+# Player Shop Management GUI Items
+player-shop-management-gui-items:
+  change-item-button:
+    material: CHEST
+    display-name: "&bChange Item for Sale"
+    lore:
+      - "&7Hold the new item in your hand"
+      - "&7and click here to change it."
+  change-price-button:
+    material: GOLD_INGOT
+    display-name: "&bChange Price"
+    lore:
+      - "&7Click to set a new price."
+  change-quantity-button:
+    material: IRON_INGOT
+    display-name: "&bChange Quantity"
+    lore:
+      - "&7Click to set a new quantity."
+  withdraw-earnings-button:
+    material: DIAMOND
+    display-name: "&aWithdraw Earnings"
+    lore:
+      - "&7Current Earnings: &6$%earnings%"
+      - "&7Click to withdraw all earnings."
+  remove-shop-button:
+    material: BARRIER
+    display-name: "&cRemove Shop"
+    lore:
+      - "&7Click to permanently remove this shop."
+
+# Spawner GUI Items
+spawner-gui-items:
+  filler-item:
+    material: BLACK_STAINED_GLASS_PANE
+    display-name: " "
+  spawner-display:
+    material: SPAWNER
+    display-name: "&e%spawner_type% Spawner"
+    lore:
+      - "&7Current Stack: &b%current_stack%"
+      - "&7Max Stack: &b%max_stack%"
+      - ""
+      - "&8Click a green pane to add"
+      - "&8Click a red pane to remove"
+  add-button:
+    material: LIME_STAINED_GLASS_PANE
+    display-name: "&a+%amount%"
+  remove-button:
+    material: RED_STAINED_GLASS_PANE
+    display-name: "&c-%amount%"
+  upgrade-button:
+    material: NETHER_STAR
+    display-name: "&bUpgrade Spawner"
+    lore:
+      - "&7Click to open the upgrade menu."
+
+# Spawner Shop GUI Items
+spawner-shop-gui-items:
+  spawner-item:
+    material: SPAWNER
+    display-name: "&e%spawner_type% Spawner"
+    lore:
+      - "&7Cost: &6%cost% Mobcoins"
+      - ""
+      - "&eClick to purchase!"
+
+# Minion Command Messages
+minion-command-messages:
+  player-only: "&cThis command can only be run by a player."
+  minion-system-disabled: "&cThe minion system is currently disabled."
+  usage: "&cUsage: /minion <type>"
+  available-types-header: "&e--- Available Minion Types ---"
+  available-types-footer: "&e------------------------------"
+  type-list-format: "&b%category%: &f%types%"
+  received-minion: "&aYou have received a %minion_display_name% Minion!"
+  invalid-type: "&cInvalid minion type. Use /minion to see available types."
+
+# Mobcoin Command Messages
+mobcoin-command-messages:
+  no-permission: "&cYou do not have permission to use this command."
+  usage: "&cUsage: /mobcoin <add|remove|set|pay> <player> <amount>"
+  player-not-found: "&cPlayer '%player_name%' not found."
+  amount-positive: "&cAmount must be a positive number."
+  invalid-amount: "&cInvalid amount: %amount%"
+  prefix: "&e[Mobcoins] "
+  add-sender: "&aAdded %amount% mobcoins to %player_name%."
+  add-target: "&aYou received %amount% mobcoins."
+  remove-sender: "&aRemoved %amount% mobcoins from %player_name%."
+  remove-target: "&cYou lost %amount% mobcoins."
+  not-enough-mobcoins: "&c%player_name% does not have enough mobcoins."
+  set-sender: "&aSet %player_name%'s mobcoins to %amount%."
+  set-target: "&eYour mobcoins have been set to %amount%."
+  pay-self: "&cYou cannot pay yourself."
+  pay-sender: "&aYou sent %amount% mobcoins to %player_name%."
+  pay-target: "&aYou received %amount% mobcoins from %player_name%."
+
+# Mobcoin Shop Command Messages
+mobcoin-shop-command-messages:
+  player-only: "&cThis command can only be run by a player."
+
+# Minion Debug Command Messages
+minion-debug-command-messages:
+  player-only: "&cThis command can only be run by a player."
+  no-permission: "&cYou do not have permission to use this command."
+  help-header: "&e--- Minion Debug Help ---"
+  help-status: "&e/miniondebug status - Check minion system status."
+  help-list: "&e/miniondebug list - List all active minions."
+  help-reload: "&e/miniondebug reload - Reload minion configurations."
+  status-enabled: "&eMinion System Enabled: &aTrue"
+  status-disabled: "&eMinion System Enabled: &cFalse"
+  status-loaded-types: "&eLoaded Minion Types: &b%count%"
+  status-debug-mode-enabled: "&eDebug Mode: &aTrue"
+  status-debug-mode-disabled: "&eDebug Mode: &cFalse"
+  list-header: "&e--- Active Minions ---"
+  list-no-minions: "&7No minions currently active."
+  list-owner-format: "&bOwner: %owner_name%"
+  list-minion-format: "&7  - Type: %type_name%, Loc: %location%, Entity: %entity_status%"
+  list-entity-spawned: "&aSpawned"
+  list-entity-not-spawned: "&cNot Spawned"
+  reload-success: "&aMinion configurations reloaded."
+  unknown-subcommand: "&cUnknown subcommand. Use /miniondebug for help."
+
+# Hades Spawner Command Messages
+hades-spawner-command-messages:
+  no-permission: "&cYou do not have permission to use this command."
+  usage: "&cUsage: /hadespawner <EntityType> [player]"
+  invalid-entity-type: "&cInvalid EntityType: %type%"
+  available-types: "&cAvailable types: %types%"
+  player-not-found: "&cPlayer '%player_name%' not found."
+  specify-player-console: "&cYou must specify a player when running this command from console."
+  success: "&aGave %player_name% a %entity_type% spawner."
+
+# Kill Custom Mobs Command Messages
+kill-custom-mobs-command-messages:
+  no-permission: "&cYou do not have permission to use this command."
+  success: "&aKilled %count% custom spawner mobs across all worlds."
+
+# Player Shop Command Messages
+player-shop-command-messages:
+  player-only: "&cThis command can only be run by a player."
+  no-permission: "&cYou do not have permission to use this command."
+  help-header: "&e--- Player Shop Help ---"
+  help-create: "&e/playershop create - Start creating a new shop."
+  help-remove: "&e/playershop remove - Remove the shop you are looking at."
+  help-save: "&e/playershop save - Save all player shops (admin)."
+  already-in-creation: "&cYou are already in shop creation mode. Type 'cancel' to exit."
+  create-start: "&aStarting shop creation. Right-click the chest you want to use for your shop."
+  remove-start: "&aRight-click the shop's chest to remove it. Type 'cancel' to exit."
+  save-no-permission: "&cYou do not have permission to save shops."
+  shops-saved: "&aPlayer shops saved."
+  unknown-subcommand: "&cUnknown subcommand. Use /playershop for help."
+
+# Upgrade Item Command Messages
+upgrade-item-command-messages:
+  player-only: "&cThis command can only be run by a player."
+  not-holding-item: "&cYou must be holding a Coin Hunter item to upgrade it."
+  no-metadata: "&cThis item has no metadata and cannot be upgraded."
+  not-upgradable: "&cThis is not an upgradable Coin Hunter item."
+  max-tier: "&cThis item is already at the maximum tier."
+  no-fragment: "&cYou need an Armor Upgrade Fragment to do that!"
+  upgrade-failed: "&cFailed to create upgraded item. Please contact an administrator."
+  success: "&aYour item has been upgraded to Tier %tier%!"
+
+# Upgrade Armor Command Messages
+upgrade-armor-command-messages:
+  player-only: "&cThis command can only be run by a player."
+  not-holding-armor: "&cYou must be holding a piece of Coin Hunter armor to upgrade it."
+  no-metadata: "&cThis armor has no metadata and cannot be upgraded."
+  not-upgradable: "&cThis is not an upgradable piece of armor."
+  max-tier: "&cThis armor is already at the maximum tier."
+  no-fragment: "&cYou need an Armor Upgrade Fragment to do that!"
+  upgrade-failed: "&cFailed to create upgraded armor. Please contact an administrator."
+  success: "&aYour armor has been upgraded to Tier %tier%!"
+
+# Give Island Upgrade Command Messages
+give-island-upgrade-command-messages:
+  no-permission: "&cYou do not have permission to use this command."
+  usage: "&cUsage: /giveislandupgrade <player> <type> <level>"
+  player-not-found: "&cPlayer '%player_name%' not found."
+  invalid-upgrade-type: "&cInvalid upgrade type: %type%. Available: %types%"
+  invalid-level: "&cInvalid level: %level%. Must be a positive integer."
+  success: "&aGave %player_name% a Level %level% %type% Island Upgrade."
+
+# Give Upgrade Fragment Command Messages
+give-upgrade-fragment-command-messages:
+  no-permission: "&cYou do not have permission to use this command."
+  usage: "&cUsage: /giveupgradefragment <player> [amount]"
+  player-not-found: "&cPlayer '%player_name%' not found."
+  invalid-amount: "&cInvalid amount: %amount%. Must be a positive integer."
+  success: "&aGave %player_name% %amount% Armor Upgrade Fragment(s)."
+
+# Gen Listener Messages
+gen-listener-messages:
+  purchase-success: "&aYou purchased a %gen_name%!"
+  transaction-error: "&cAn error occurred during the transaction: %error_message%"
+  cannot-afford: "&cYou cannot afford this generator!"
+
+# Island GUI Listener Messages
+island-gui-listener-messages:
+  no-island: "&cYou do not have an island yet! Use /island create."
+  not-owner: "&cYou are not the owner of this island."
+  teleport-success: "&aTeleported to your island home."
+
+# Island Protection Listener Messages
+island-protection-listener-messages:
+  no-break-permission: "&cYou do not have permission to break blocks on this island."
+  no-build-permission: "&cYou do not have permission to build on this island."
+  no-interact-permission: "&cYou do not have permission to interact with blocks on this island."
+
+# Island Upgrade Listener Messages
+island-upgrade-listener-messages:
+  place-success: "&aYou have placed an %type% (Level %level%)."
+  break-success: "&eYou have picked up an %type%."
+
+# Minion Listener Messages
+minion-listener-messages:
+  no-permission-place: "&cYou do not have permission to place minions."
+  no-permission-break: "&cYou do not have permission to break minions."
+  not-your-minion: "&cThis is not your minion."
+  minion-placed: "&aYou have placed a %type% minion!"
+  minion-broken: "&eYou have picked up your %type% minion."
+  minion-inventory-full: "&cYour minion's inventory is full! Link a chest or clear some space."
+  minion-linked-chest: "&aMinion linked to chest at %location%."
+  minion-unlinked-chest: "&eMinion unlinked from chest."
+  minion-no-chest-found: "&cNo chest found at this location."
+
+# Minion Inventory Listener Messages
+minion-inventory-listener-messages:
+  debug-click-cancelled: "DEBUG: Minion inventory click cancelled on filler slot %slot%"
+  debug-saved-inventory: "DEBUG: Saved inventory for minion %type_id% on close. Contents: %contents%"
+
+# Mobcoin Shop Listener Messages
+mobcoin-shop-listener-messages:
+  shop-page-not-found: "&cShop page not found: %page_id%"
+  purchase-success: "&aYou purchased the %item_name%!"
+  not-enough-mobcoins: "&cYou don't have enough mobcoins for that!"
+  unknown-shop-action: "&cUnknown shop action: %action_type%"
+
+# Mobcoin Enchant Listener Messages
+mobcoin-enchant-listener-messages:
+  gui-title: "&8Enchantment Shop"
+  not-holding-sword: "&cYou must be holding a Coin Hunter Sword to enchant it!"
+  invalid-enchantment: "&cInvalid enchantment."
+  purchase-success: "&aYour Coin Hunter Sword has been enchanted with %enchant_name% %enchant_level%!"
+  not-enough-mobcoins: "&cYou don't have enough mobcoins for that!"
+
+# Mobcoin Upgrade Listener Messages
+mobcoin-upgrade-listener-messages:
+  gui-title: "&8Upgrade Gear"
+  not-holding-item: "&cYou are no longer holding the item to upgrade!"
+  purchase-success: "&aYour item has been upgraded to Tier %tier%!"
+  not-enough-mobcoins: "&cYou don't have enough mobcoins for that!"
+
+# Spawner Inventory Listener Messages
+spawner-inventory-listener-messages:
+  add-success: "&aAdded %amount% spawners. New stack: %new_stack%"
+  add-not-enough-inventory: "&cYou don't have enough spawners of that type in your inventory!"
+  remove-success: "&aRemoved %amount% spawners. New stack: %new_stack%"
+  remove-not-enough-space: "&cNot enough space in your inventory!"
+  remove-not-enough-stack: "&cNot enough spawners in the stack to remove that many!"
+
+# Spawner Shop Listener Messages
+spawner-shop-listener-messages:
+  shop-not-configured: "&cSpawner shop is not configured."
+  purchase-success: "&aYou purchased a %spawner_type% spawner!"
+  not-enough-mobcoins: "&cYou don't have enough mobcoins for that!"

@@ -1,0 +1,12 @@
+item:
+  material: "LEATHER_HELMET"
+  color: "255,0,0" # RGB for Red
+  name: "&cCoin Hunter Helmet &7(Tier 1)"
+  lore:
+    - "&7A special helmet that increases"
+    - "&7your Mobcoin drops by &b5%&7."
+    - ""
+    - "&eCost: &6100 Mobcoins"
+cost: 100
+command: "givetiereditem %player% coinhunter_helmet 1"
+slot: 10

@@ -1,0 +1,13 @@
+id: "diamond_miner"
+minion:
+  display-name: "&bDiamond Miner"
+  action-delay: 25
+  block-to-place: "DIAMOND_ORE"
+  tool: "DIAMOND_PICKAXE"
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    leather-color: "85,255,255" # Cyan
+  inventory-size: 9

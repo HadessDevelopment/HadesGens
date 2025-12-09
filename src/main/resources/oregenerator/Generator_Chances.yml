@@ -1,0 +1,11 @@
+# Configuration for the custom cobblestone generator.
+# Chances are cumulative. The system checks from top to bottom.
+# Example: A random value of 0.04 would result in EMERALD_ORE because it's < 0.05 but not < 0.01.
+# The final 'chance' of 1.0 ensures that if no other ore is chosen, cobblestone will be the result.
+generation-chances:
+  DIAMOND_ORE: 0.01  # 1% chance
+  EMERALD_ORE: 0.05  # 4% chance (0.05 - 0.01)
+  GOLD_ORE:    0.10  # 5% chance (0.10 - 0.05)
+  IRON_ORE:    0.20  # 10% chance (0.20 - 0.10)
+  COAL_ORE:    0.40  # 20% chance (0.40 - 0.20)
+  STONE: 1.00

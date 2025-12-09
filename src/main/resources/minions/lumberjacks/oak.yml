@@ -1,0 +1,14 @@
+id: "oak_lumberjack"
+minion:
+  display-name: "&6Oak Lumberjack"
+  action-delay: 10
+  # For non-miner types, this is the block they work on/break
+  block-to-place: "OAK_LOG"
+  tool: "DIAMOND_AXE"
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    leather-color: "139,69,19" # Brown
+  inventory-size: 9

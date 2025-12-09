@@ -1,0 +1,114 @@
+# ------------------------------------------ #
+# HadesGens Spawner Upgrade Configuration   #
+# ------------------------------------------ #
+
+# Define the upgrades available for spawners.
+# Each upgrade has multiple levels, each with a cost and an effect value.
+# Cost is in Mobcoins.
+
+fuel:
+  item: COAL_BLOCK
+  duration-per-item-seconds: 3600 # 1 hour per coal block
+
+gui:
+  back-button:
+    material: ARROW
+    name: "&cBack"
+    lore:
+      - "&7Return to the main spawner menu."
+
+upgrades:
+  SPEED:
+    max-level: 10
+    gui:
+      material: SUGAR
+      name: "&aSpeed Upgrade"
+      lore:
+        - "&7Reduces the spawn delay of this spawner."
+        - ""
+        - "&7Current Level: &b%current_level%/%max_level%"
+        - "&7Current Effect: &b-%.2f%% Delay"
+        - ""
+        - "&7Cost to Upgrade: &6%cost% Mobcoins"
+        - "&eClick to upgrade!"
+    levels:
+      1: { cost: 1000, value: 0.05 }
+      2: { cost: 2500, value: 0.10 }
+      3: { cost: 5000, value: 0.15 }
+      4: { cost: 10000, value: 0.20 }
+      5: { cost: 20000, value: 0.25 }
+      6: { cost: 40000, value: 0.30 }
+      7: { cost: 80000, value: 0.35 }
+      8: { cost: 150000, value: 0.40 }
+      9: { cost: 300000, value: 0.45 }
+      10: { cost: 500000, value: 0.50 }
+  EFFICIENCY:
+    max-level: 10
+    gui:
+      material: EMERALD
+      name: "&bEfficiency Upgrade"
+      lore:
+        - "&7Increases Mobcoin drops from this spawner's mobs."
+        - ""
+        - "&7Current Level: &b%current_level%/%max_level%"
+        - "&7Current Bonus: &b+%.2f%% Mobcoins"
+        - ""
+        - "&7Cost to Upgrade: &6%cost% Mobcoins"
+        - "&eClick to upgrade!"
+    levels:
+      1: { cost: 1500, value: 0.10 }
+      2: { cost: 3000, value: 0.20 }
+      3: { cost: 6000, value: 0.30 }
+      4: { cost: 12000, value: 0.40 }
+      5: { cost: 25000, value: 0.50 }
+      6: { cost: 50000, value: 0.60 }
+      7: { cost: 100000, value: 0.70 }
+      8: { cost: 200000, value: 0.80 }
+      9: { cost: 400000, value: 0.90 }
+      10: { cost: 800000, value: 1.00 }
+  EMPOWERED:
+    max-level: 1
+    gui:
+      material: DRAGON_EGG
+      name: "&cEmpowered Mobs"
+      lore:
+        - "&7Causes this spawner to produce"
+        - "&7stronger, more rewarding mobs."
+        - ""
+        - "&7Status: %status%"
+        - ""
+        - "&7Cost: &6%cost% Mobcoins"
+        - "&eClick to purchase!"
+    levels:
+      1: { cost: 250000, value: 1 }
+  DAYLIGHT_HUNTER:
+    max-level: 1
+    gui:
+      material: GLOWSTONE
+      name: "&eDaylight Hunter"
+      lore:
+        - "&7Allows this spawner to spawn mobs"
+        - "&7regardless of the light level."
+        - ""
+        - "&7Status: %status%"
+        - ""
+        - "&7Cost: &6%cost% Mobcoins"
+        - "&eClick to purchase!"
+    levels:
+      1: { cost: 150000, value: 1 }
+  CHUNK_LOADER:
+    max-level: 1
+    gui:
+      material: BEACON
+      name: "&cChunk Loader Upgrade"
+      lore:
+        - "&7Keeps this spawner's chunk loaded"
+        - "&7even when no players are nearby."
+        - "&4&lWARNING: &cThis can cause lag if overused!"
+        - ""
+        - "&7Status: %status%"
+        - ""
+        - "&7Cost: &6%cost% Mobcoins"
+        - "&eClick to purchase!"
+    levels:
+      1: { cost: 1000000, value: 1 }

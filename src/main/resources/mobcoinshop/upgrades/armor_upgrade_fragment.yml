@@ -1,0 +1,11 @@
+item:
+  material: "AMETHYST_SHARD"
+  name: "&dArmor Upgrade Fragment"
+  lore:
+    - "&7A mysterious fragment used to"
+    - "&7upgrade Coin Hunter gear."
+    - ""
+    - "&eCost: &6500 Mobcoins"
+cost: 500
+command: "give %player% hadesgens:armor_upgrade_fragment 1"
+slot: 31

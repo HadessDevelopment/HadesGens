@@ -1,0 +1,15 @@
+# ------------------------------------------ #
+# HadesGens Spawner Configuration           #
+# ------------------------------------------ #
+
+# The maximum number of spawners that can stack in one block.
+max-stack-size: 1024
+
+# The radius (in blocks) within which custom spawner mobs of the same type will merge.
+merge-radius: 5.0
+
+# The default EntityType to assign to a spawner if its type cannot be determined.
+default-spawner-type: "PIG"
+
+# Set to true to display floating nametags above spawner blocks showing their stack count.
+enable-nametags: true

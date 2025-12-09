@@ -1,0 +1,13 @@
+id: "coal_miner"
+minion:
+  display-name: "&8Coal Miner"
+  action-delay: 8
+  block-to-place: "COAL_ORE"
+  tool: "DIAMOND_PICKAXE"
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    leather-color: "50,50,50" # Dark Gray
+  inventory-size: 9

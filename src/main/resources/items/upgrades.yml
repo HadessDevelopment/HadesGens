@@ -1,0 +1,28 @@
+# ------------------------------------------ #
+# HadesGens Upgrade Configuration           #
+# ------------------------------------------ #
+
+# Define the mobcoin cost to upgrade Coin Hunter gear to the next tier.
+# The key is the tier you are upgrading TO (e.g., '2' is the cost to upgrade from Tier I to Tier II).
+upgrade-costs:
+  2: 500
+  3: 1000
+  4: 2000
+  5: 4000
+  6: 8000
+  7: 16000
+  8: 32000
+  9: 64000
+  10: 128000
+
+# Configuration for Coin Hunter Armor bonuses.
+# These values are multiplied by the item's tier to get the total bonus.
+coin-hunter-armor-bonuses:
+  helmet: 0.05 # 5% mobcoin drop bonus per tier
+  chestplate: 0.08 # 8% mobcoin drop bonus per tier
+  leggings: 0.07 # 7% mobcoin drop bonus per tier
+  boots: 0.04 # 4% mobcoin drop bonus per tier
+
+# Configuration for Coin Hunter Sword damage bonus.
+# This value is multiplied by the item's tier to get the total damage bonus.
+coin-hunter-sword-bonus: 0.50 # 50% damage bonus per tier

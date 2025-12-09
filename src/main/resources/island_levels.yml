@@ -1,0 +1,24 @@
+# ------------------------------------------ #
+# HadesGens Island Level Configuration      #
+# ------------------------------------------ #
+
+# Define the point value for each block type.
+block-values:
+  DIAMOND_BLOCK: 100
+  EMERALD_BLOCK: 120
+  GOLD_BLOCK: 80
+  IRON_BLOCK: 60
+  NETHERITE_BLOCK: 500
+  BEACON: 1000
+  DRAGON_EGG: 5000
+  DEFAULT: 1 # Fallback for any block not listed
+
+# Define the base point value for each spawner type.
+# The total value will be this base value multiplied by the stack size.
+spawner-values:
+  ZOMBIE: 200
+  SKELETON: 250
+  CREEPER: 400
+  BLAZE: 800
+  IRON_GOLEM: 2000
+  DEFAULT: 100 # Fallback for any spawner type not listed

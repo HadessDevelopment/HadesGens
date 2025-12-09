@@ -1,0 +1,57 @@
+name: HadesGens
+version: 1.0.2
+main: com.hadesdc.hadesGens.HadesGens
+api-version: '1.20'
+depend: [Vault]
+commands:
+  gens:
+    description: Opens the generator GUI.
+    usage: /gens
+  minion:
+    description: Gives the player a minion item.
+    usage: /minion <type>
+  island:
+    description: Manages your island.
+    usage: /island [create|level|top|visit <player>|invite <player>|kick <player>]
+    aliases: [is]
+  mobshop:
+    description: Opens the Mobcoin Shop.
+    usage: /mobshop
+  mobcoin:
+    description: Manages player mobcoin balances.
+    usage: /mobcoin <add|remove|set> <player> <amount>
+    permission: hadesgens.command.mobcoin
+  upgradeitem:
+    description: Upgrades your held Coin Hunter item.
+    usage: /upgradeitem
+  givetiereditem:
+    description: Gives a player a tiered custom item.
+    usage: /givetiereditem <player> <item_id> <tier>
+    permission: hadesgens.admin.giveitem
+  giveupgradefragment:
+    description: Gives a player an armor upgrade fragment.
+    usage: /giveupgradefragment <player>
+    permission: hadesgens.admin.giveitem
+  miniondebug:
+    description: Debug commands for the minion system.
+    usage: /miniondebug [status|list|reload]
+    permission: hadesgens.admin.miniondebug
+  hadespawner:
+    description: Gives a custom spawner item.
+    usage: /hadespawner <EntityType> [player]
+    permission: hadesgens.command.hadespawner
+  killcustommobs:
+    description: Kills all custom spawner mobs.
+    usage: /killcustommobs
+    permission: hadesgens.command.killcustommobs
+  spawnershop:
+    description: Opens the Spawner Shop.
+    usage: /spawnershop
+  playershop:
+    description: Manages player shops.
+    usage: /playershop save
+    permission: hadesgens.command.playershop
+  giveislandupgrade:
+    description: Gives a player an island upgrade item.
+    usage: /giveislandupgrade <type> [level] [player]
+    permission: hadesgens.command.giveislandupgrade

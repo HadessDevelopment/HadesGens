@@ -1,0 +1,13 @@
+id: "potato_farmer"
+minion:
+  display-name: "&ePotato Farmer"
+  action-delay: 12
+  block-to-place: "POTATOES"
+  tool: "DIAMOND_HOE"
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    leather-color: "210,180,140" # Tan
+  inventory-size: 9

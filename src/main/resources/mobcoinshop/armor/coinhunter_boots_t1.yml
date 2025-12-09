@@ -1,0 +1,12 @@
+item:
+  material: "LEATHER_BOOTS"
+  color: "255,0,0"
+  name: "&cCoin Hunter Boots &7(Tier 1)"
+  lore:
+    - "&7A special pair of boots that increases"
+    - "&7your Mobcoin drops by &b4%&7."
+    - ""
+    - "&eCost: &680 Mobcoins"
+cost: 80
+command: "givetiereditem %player% coinhunter_boots 1"
+slot: 13

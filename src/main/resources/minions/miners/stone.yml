@@ -1,0 +1,38 @@
+# ------------------------------------------ #
+# HadesGens Miner Minion Configuration      #
+# ------------------------------------------ #
+
+# The unique ID for this minion type.
+# This is used in commands like /minion give <player> <id>
+id: "stone_miner"
+
+# Settings for the minion's appearance and behavior.
+minion:
+  # The name displayed above the minion's head.
+  # Use '&' for color codes.
+  display-name: "&7Stone Miner"
+
+  # The time in seconds between each action (e.g., breaking a block).
+  action-delay: 5
+
+  # The block the minion will place and then mine.
+  # A list of all materials can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+  block-to-place: "STONE"
+
+  # The tool the minion will hold in its main hand.
+  tool: "DIAMOND_PICKAXE"
+
+  # The armor the minion will wear.
+  # You can define a color for leather armor using RGB values.
+  armor:
+    helmet: "LEATHER_HELMET"
+    chestplate: "LEATHER_CHESTPLATE"
+    leggings: "LEATHER_LEGGINGS"
+    boots: "LEATHER_BOOTS"
+    # This color will be applied to all leather armor pieces.
+    # Format is "R,G,B" (e.g., "255,0,0" for red).
+    leather-color: "128,128,128" # Gray
+
+  # The number of inventory slots this minion type has.
+  # Must be a multiple of 9.
+  inventory-size: 9
